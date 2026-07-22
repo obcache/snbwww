@@ -1,0 +1,12 @@
+{
+  "name": "sorryneedboost-main-website",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "check": "node tools/project-mgmt/scripts/static-check.js",
+    "version:show": "node tools/project-mgmt/scripts/version-show.js",
+    "version:sync": "node tools/project-mgmt/scripts/version-sync.js",
+    "version:bump": "node tools/project-mgmt/scripts/version-bump.js",
+    "commit:patch": "node tools/project-mgmt/scripts/commit-patch.js"
+  }
+}
