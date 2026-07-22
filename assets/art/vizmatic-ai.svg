@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">Vizmatic AI</title><desc id="desc">Musical features, lyrics, and scene concepts orbit a cinematic rendering pipeline.</desc>
+<defs>
+<filter id="blur40"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="blur18"><feGaussianBlur stdDeviation="18"/></filter>
+<filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="grain" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer></filter>
+<linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030612"/><stop offset=".48" stop-color="#071426"/><stop offset="1" stop-color="#120619"/></linearGradient>
+<radialGradient id="cyan"><stop stop-color="#bffcff"/><stop offset=".18" stop-color="#36e6ff"/><stop offset=".55" stop-color="#087aa3" stop-opacity=".7"/><stop offset="1" stop-color="#021622" stop-opacity="0"/></radialGradient>
+<radialGradient id="magenta"><stop stop-color="#ffd5ff"/><stop offset=".16" stop-color="#ff45bd"/><stop offset=".55" stop-color="#702169" stop-opacity=".65"/><stop offset="1" stop-color="#18031c" stop-opacity="0"/></radialGradient>
+<radialGradient id="gold"><stop stop-color="#fff3c4"/><stop offset=".17" stop-color="#ffc454"/><stop offset=".5" stop-color="#9d4f12" stop-opacity=".65"/><stop offset="1" stop-color="#1b0900" stop-opacity="0"/></radialGradient>
+<linearGradient id="film" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#25102b"/><stop offset="1" stop-color="#071d2a"/></linearGradient></defs><rect width="1920" height="1080" fill="url(#night)"/>
+<circle cx="960" cy="520" r="510" fill="url(#magenta)" opacity=".13" filter="url(#blur40)"/>
+<circle cx="960" cy="520" r="380" fill="url(#cyan)" opacity=".17" filter="url(#blur40)"/>
+<g fill="none" stroke-opacity=".26"><circle cx="960" cy="520" r="390" stroke="#79efff" stroke-width="2"/><circle cx="960" cy="520" r="300" stroke="#ff77cf" stroke-width="2" stroke-dasharray="8 18"/><circle cx="960" cy="520" r="215" stroke="#ffd06a" stroke-width="2"/></g>
+<g transform="translate(960 520)"><rect x="-220" y="-145" width="440" height="290" rx="28" fill="url(#film)" stroke="#d9fbff" stroke-opacity=".5" stroke-width="3"/>
+<path d="M-150 90 Q-35-90 58 10 T160-45" fill="none" stroke="#5beaff" stroke-width="12" filter="url(#glow)"/><circle cx="70" cy="-45" r="66" fill="url(#gold)" opacity=".72"/><path d="M-70-120 125 0-70 120Z" fill="#ffffff" fill-opacity=".78"/></g>
+<g font-family="Arial, sans-serif" font-size="26" fill="#dffaff" text-anchor="middle">
+<g transform="translate(960 100)"><circle r="64" fill="#07131f" stroke="#6fefff" stroke-width="2"/><text y="8">LYRICS</text></g>
+<g transform="translate(1370 250)"><circle r="64" fill="#17091a" stroke="#ff6ac7" stroke-width="2"/><text y="8">BPM</text></g>
+<g transform="translate(1470 650)"><circle r="64" fill="#1b1207" stroke="#ffd16b" stroke-width="2"/><text y="8">KEY</text></g>
+<g transform="translate(1160 920)"><circle r="64" fill="#071820" stroke="#6fefff" stroke-width="2"/><text y="8">RMS</text></g>
+<g transform="translate(650 900)"><circle r="64" fill="#180a19" stroke="#ff6ac7" stroke-width="2"/><text y="8">ENERGY</text></g>
+<g transform="translate(430 590)"><circle r="64" fill="#1b1207" stroke="#ffd16b" stroke-width="2"/><text y="8">SCENE</text></g>
+<g transform="translate(540 250)"><circle r="64" fill="#071820" stroke="#6fefff" stroke-width="2"/><text y="8">MOOD</text></g>
+</g>
+<g stroke="#c7f9ff" stroke-opacity=".3" stroke-width="2"><path d="M960 164V375"/><path d="M1320 284 1130 420"/><path d="M1412 624 1180 560"/><path d="M1125 858 1040 665"/><path d="M700 850 845 660"/><path d="M490 570 735 540"/><path d="M590 290 800 410"/></g>
+<rect width="1920" height="1080" filter="url(#grain)" opacity=".65"/></svg>
